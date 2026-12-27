@@ -1,0 +1,5 @@
+sparrow-engine>=0.1.0
+datasets>=2.18.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+Pillow>=10.0.0
